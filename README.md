@@ -8,7 +8,7 @@ I am an application security researcher and builder specializing in web applicat
 ### 🛡️ Real-World Impact & Achievements
 
 * **Enterprise Security Disclosures**: Independently audited live corporate infrastructures in South Asia, including discovering and documenting critical logical vulnerabilities in major local web frameworks.
-* **Verified Bug Bounties**: Successfully identified and responsibly disclosed operational system flaws on active consumer platforms (such as **Bhojdeals**), earning verified security bounties.
+* **Verified Bug Bounties**: Successfully identified and responsibly disclosed operational system flaws on active consumer platforms, earning verified security bounties.
 * **Engineering Portfolios**: Published fully mapped, industry-standard vulnerability assessments using the **OWASP Top 10** and **CVSS evaluation** metrics to help organizations mitigate edge-cache deception and data exposures.
 
 ---
